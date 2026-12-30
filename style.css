@@ -1,0 +1,261 @@
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5efe4;
+    color: #383a30;
+    margin: 0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #f5efe4;
+    color: #344b38;
+}
+
+header h1 {
+    font-size: 28px;
+    color: #292820;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #806b52;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #292820;
+}
+
+.hero {
+    text-align: center;
+    padding: 110px 20px;
+    background-image:
+        linear-gradient(
+            rgba(30, 45, 32, 0.45),
+            rgba(30, 45, 32, 0.45)
+        ),
+        url("images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #f5efe4;
+    margin-bottom: 30px;
+}
+
+.hero input {
+    padding: 15px;
+    width: 280px;
+    border: 1px solid #d8cbb8;
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: #ffffff;
+    outline: none;
+}
+
+.hero button {
+    padding: 15px 25px;
+    background-color: #71866A;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s ease;
+}
+
+.hero button:hover {
+    background-color: #344b38;
+    transform: translateY(-2px);
+}
+
+.destination {
+    padding: 60px 8%;
+    text-align: center;
+    background-color: #f5efe4;
+}
+
+.destination h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.destination-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.destination-card {
+    background-color: #ffffff;
+    padding: 20px;
+    width: 250px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(41, 40, 32, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.destination-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.destination-card h3 {
+    font-size: 23px;
+    margin-top: 12px;
+    margin-bottom: 6px;
+    color: #1e2d20;
+}
+
+.destination-card p {
+    font-size: 14px;
+    color: #71866A;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.save-btn {
+    background-color: #344b38;
+    color: #ffffff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.save-btn:hover {
+    background-color: #1e2d20;
+}
+
+.my-trips{
+    padding: 50px 8%;
+    text-align: center;
+    background-color: #ede3d5;
+}
+.my-trips h2{
+    font-size: 32px;
+    color: #344b38;
+    margin-bottom: 15px;
+}
+
+.my-trips p{
+    font-size: 16px;
+    color: #71866A;
+}
+
+.empty-trips{
+    background-color: #f5efe4;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 600px;
+    margin: 20px auto 0;
+}
+.empty-trips p{
+    margin: 8px 0;
+    line-height: 1.6;
+}
+
+.footer {
+    background-color: #344b38;
+    color: #f5efe4;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.footer h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    header nav a {
+        margin: 0 8px;
+    }
+    .hero h2 {
+        font-size: 32px;
+    }
+    .hero input {
+        width: 85%;
+        margin-bottom: 12px;
+    }
+    .destination-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .destination-card {
+        width: 85%;
+    }
+}
+.empty-trips button{
+    background-color: #71866A;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    margin-left: 12px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.empty-trips button:hover{
+    background-color: #344b38;
+}
+
+#searchMessage {
+    display: none;
+    background-color: rgba(245, 239, 228, 0.95);
+    color: #344b38;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin-top: 15px;
+}

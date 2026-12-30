@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripWise - Smart Travel Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>TripWise</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#explore">Explore</a>
+            <a href="#mytrips">My Trips</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <h2>Plan Your Next Adventure</h2>
+            <p>Discover destinations and plan your perfect trip</p>
+            <input type="text" id="searchInput" placeholder="Enter your destination">
+            <button id="searchBtn">Search</button>
+            <p id="searchMessage"></p>
+        </section>
+
+        <section class="destination" id="explore">
+            <h2>Popular Destinations</h2>
+            <div class="destination-container">
+                <div class="destination-card" data-destination="Bali">
+                    <img src="images/bali.jpg" alt="Bali beach">
+                    <h3>Bali</h3>
+                    <p>Explore beautiful beaches</p>
+                    <button class="save-btn">Save Trip</button>
+                </div>
+
+                <div class="destination-card" data-destination="Switzerland">
+                    <img src="images/switzerland.jpg" alt="Swiss mountain">
+                    <h3>Switzerland</h3>
+                    <p>Experience beautiful mountains</p>
+                    <button class="save-btn">Save Trip</button>
+                </div>
+
+                <div class="destination-card" data-destination="Paris">
+                    <img src="images/paris.jpg" alt="Paris Eiffel Tower">
+                    <h3>Paris</h3>
+                    <p>Discover the city of love</p>
+                    <button class="save-btn">Save Trip</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="my-trips" id = "mytrips">
+        <h2>My Trips (<span id="tripCount">0</span>)</h2>
+        <p>Your saved adventures will appear here.</p>
+        
+        <div class="empty-trips">
+            <p>You haven't saved any trips yet</p>
+            <p>Explore destinations and start planning your next adventure!</p>
+        </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <h2>TripWise</h2>
+        <p>Plan your journey. Explore the world.</p>
+        <p>&copy; 2026 TripWise. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
